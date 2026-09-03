@@ -1,0 +1,85 @@
+{
+  "style": "Professional hair extension product photo, close-up on light gray textured studio background, soft even lighting, realistic e-commerce catalog style, no text, no watermark, no logos",
+  "products": [
+    {
+      "file": "gen-seamless-tape.png",
+      "title": "Seamless Tape Hair",
+      "prompt": "Seamless tape-in hair extensions product photo: ash blonde highlighted straight human hair with very thin translucent PU adhesive tabs, tabs lie completely flat, show front tab thinner than back tab, lightweight invisible tape weft close-up, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-vlight-tape.png",
+      "title": "V light hair extensions",
+      "prompt": "V-light hair extensions product photo: dark brown straight human hair strands individually attached to narrow white adhesive backing strips in rows, small sections ready for LED adhesive installation, close-up top-down view, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-flexible-tip.png",
+      "title": "Flexible Tip Hair",
+      "prompt": "Flexible tip hair extensions product photo: light blonde ombre human hair bundles fanned out, each strand ends with small keratin bond and soft translucent plastic thread loop tip (NOT metal wire), close-up macro showing flexible plastic thread, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-six-d.png",
+      "title": "6D Hair extensions",
+      "prompt": "6D hair extensions application tool product photo: black handheld specialized hair extension machine loaded with multiple thin black hair strands ready to attach 5 strands at once, hand holding applicator, salon tool close-up, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-hand-tied-weft.png",
+      "title": "Hand tied Hair Weft",
+      "prompt": "Hand tied hair weft product photo: neatly folded bundle of light blonde straight human hair weft with extremely thin invisible seam line at top, thinner than machine weft, tied with thin string, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-v-tip.png",
+      "title": "V-Tip Hair",
+      "prompt": "V-tip keratin hair extensions product photo: hand holding two bundles of human hair with distinct V-shaped keratin fusion tips at ends, one blonde one brown highlighted, K-tip nail shape clearly visible, close-up macro, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-injected-weft.png",
+      "title": "Injected Wefts",
+      "prompt": "Injected weft hair extensions product photo: long uncut injected tape weft bundle folded, light brown straight hair with blue adhesive tape strip along top where hair is injected into tape mimicking scalp growth, 80cm wide weft close-up, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-tape-weft.png",
+      "title": "Tape weft",
+      "prompt": "Tape weft hair extensions product photo: long uncut tape-in weft bundle, light ash blonde straight hair bound with black tape strip along top edge, uncut continuous weft 80cm width folded, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-flip-in.png",
+      "title": "Flip in hair extensions",
+      "prompt": "Flip-in clip hair extensions product photo: brown straight hair weft piece showing underside with lace net covering machine weft and several metal clips sewn along top, flip-in style one-piece extension, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-halo-weft.png",
+      "title": "Halo Weft",
+      "prompt": "Halo weft hair extensions product photo: hands holding halo hair extension showing transparent adjustable nylon wire line at top with long straight light brown hair hanging down, no clips, wire sits on head, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-classical-clip-in.png",
+      "title": "Classical Clip In Hair",
+      "prompt": "Classical clip-in hair extensions product photo: light brown straight hair weft strips with multiple metal snap clips sewn along top on machine weft, several weft pieces with clips visible, 8-piece set style, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-lace-clip-in.png",
+      "title": "Lace Clip In Hair",
+      "prompt": "Lace clip-in hair extensions product photo: blonde straight hair showing underside where delicate lace net is sewn onto machine weft with metal clips attached, natural seamless lace base visible, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-flat-clip-in.png",
+      "title": "Flat Clip in Hair",
+      "prompt": "Flat clip-in hair extensions product photo: blonde highlighted straight hair weft pieces laid flat showing flat thin weft base with metal clips sewn on top, flat weft clip-in set, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-injection-clip-in.png",
+      "title": "Injection Clip in Hair",
+      "prompt": "Injection clip-in hair extensions product photo: dark brown straight hair weft showing invisible injected weft top edge with metal clips sewn on, most invisible clip-in type, close-up of clip attachment on injected weft, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-ponytail.png",
+      "title": "Ponytail",
+      "prompt": "Ponytail hair extension product photo: light blonde straight ponytail extension with wrap-around comb clip at top designed to attach around natural ponytail, single ponytail piece hanging vertically, professional catalog photo on light gray background"
+    },
+    {
+      "file": "gen-customized-products.png",
+      "title": "Customized products",
+      "prompt": "Custom hair extension manufacturing product photo: designer hand using stylus on digital tablet showing technical drawing of custom hair weft with measurements, hair extension prototype design on screen, factory customization concept, professional catalog photo on light gray background"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+:root {
+  --brand: #1f6b54;
+  --brand-dark: #134f3d;
+  --brand-muted: #4a7c66;
+  --page-bg: #cee8cd;
+  --card-shadow: 2px 2px 2px rgba(0, 0, 0, 0.25);
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Outfit', 'Segoe UI', sans-serif;
+  --hero-bg-start: #edf5f0;
+  --hero-bg-mid: #f3f0e6;
+  --hero-bg-end: #e8efe8;
+  --hero-accent: #b7791f;
+  --hero-border: rgba(31, 107, 84, 0.22);
+  --hero-shadow: rgba(19, 79, 61, 0.12);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: #333;
+  background-color: var(--page-bg);
+  background-image: url('@/assets/images/fabric.png');
+  background-repeat: repeat;
+}
+
+.font-script {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.text-brand {
+  color: var(--brand);
+}
+
+.text-brand-dark {
+  color: var(--brand-dark);
+}
