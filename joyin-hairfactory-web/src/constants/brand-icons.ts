@@ -10,6 +10,7 @@ import googlepayIcon from '@/assets/icons/googlepay.svg'
 import instagramIcon from '@/assets/icons/instagram.svg'
 import mastercardIcon from '@/assets/icons/mastercard.svg'
 import paypalIcon from '@/assets/icons/paypal.svg'
+import qrInstagram from '@/assets/icons/qr-instagram.png'
 import qrWechat from '@/assets/icons/qr-wechat.jpg'
 import qrWhatsapp from '@/assets/icons/qr-whatsapp.jpg'
 import threadsIcon from '@/assets/icons/threads.png'
@@ -32,8 +33,8 @@ export const PAYMENT_ICONS = [
 ] as const
 
 export const SOCIAL_URLS = {
-  facebook: 'https://www.facebook.com/joyinhairfacotry/',
-  instagram: 'https://www.instagram.com/lhaichao/',
+  facebook: 'https://www.facebook.com/profile.php?id=61594922411423&sk=reels_tab',
+  instagram: 'https://www.instagram.com/eason17661377189/',
 } as const
 
 export const SOCIAL_LINKS = [
@@ -43,7 +44,8 @@ export const SOCIAL_LINKS = [
 ] as const
 
 export const CONTACT_QR_CODES = [
-  { href: '#', src: qrWhatsapp, alt: 'WhatsApp QR code', label: 'WhatsApp' },
+  { href: SOCIAL_URLS.instagram, src: qrInstagram, alt: 'Instagram QR code', label: 'Instagram' },
+  { href: 'https://wa.me/8617661377189', src: qrWhatsapp, alt: 'WhatsApp QR code', label: 'WhatsApp' },
   { href: '#', src: qrWechat, alt: 'WeChat QR code', label: 'WeChat' },
 ] as const
 

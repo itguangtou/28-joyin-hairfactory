@@ -37,6 +37,7 @@ import { SITE_NAME } from '@/constants/site'
         </div>
 
         <div class="hero__aside">
+          <p class="hero__bullets-intro">{{ HERO_CONTENT.bulletsIntro }}</p>
           <ul class="hero__bullets">
             <li v-for="item in HERO_CONTENT.bullets" :key="item">{{ item }}</li>
           </ul>
@@ -124,15 +125,35 @@ import { SITE_NAME } from '@/constants/site'
   align-items: stretch;
 }
 
-.hero__bullets {
+.hero__bullets-intro {
   margin: 0;
   padding: 0.5rem 0 0 0.25rem;
+  font-family: var(--font-body);
+  font-size: clamp(0.85rem, 3.5vw, 1rem);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--brand-muted);
+}
+
+.hero__bullets {
+  margin: 0.45rem 0 0;
+  padding: 0 0 0 0.25rem;
   list-style: none;
   font-family: var(--font-body);
   font-size: clamp(0.85rem, 3.5vw, 1rem);
   font-weight: 400;
   line-height: 1.65;
   color: var(--brand-muted);
+}
+
+.hero__bullets li {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.hero__bullets li::before {
+  content: '•';
+  flex-shrink: 0;
 }
 
 .hero__bullets li + li {

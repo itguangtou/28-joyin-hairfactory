@@ -103,7 +103,7 @@
   }
 
   .info-section__image--textures {
-    @apply aspect-[3/2] w-full border border-[#ccc] bg-[#fafafa] object-cover object-top max-home:min-h-[240px] home:min-h-full home:flex-1 home:aspect-auto;
+    @apply aspect-[1058/782] w-full border border-[#ccc] bg-[#fafafa] object-contain home:h-full home:min-h-0 home:flex-1 home:aspect-auto;
   }
 
   .info-section__image--length {
@@ -162,7 +162,7 @@
   }
 
   .contact-section__qrs {
-    @apply grid max-w-[280px] grid-cols-2 gap-2.5 home:max-w-[320px] home:gap-3;
+    @apply grid max-w-[420px] grid-cols-3 gap-2.5 home:max-w-[480px] home:gap-3;
   }
 
   .contact-section__map {

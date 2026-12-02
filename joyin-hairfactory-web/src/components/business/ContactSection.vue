@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import contactMapImg from '@/assets/images/contact-map.png'
-import BrandTitle from '@/components/business/BrandTitle.vue'
 import { CONTACT_QR_CODES } from '@/constants/brand-icons'
 import { CONTACT_SECTION } from '@/constants/sections'
 import { SITE_NAME } from '@/constants/site'
@@ -12,7 +11,7 @@ import { SITE_NAME } from '@/constants/site'
       <div class="contact-section__info">
         <div class="contact-section__text">
           <h3 class="home-card__title home-card__title--left">{{ CONTACT_SECTION.title }}</h3>
-          <BrandTitle tag="p" align="left" lowercase-in class="contact-section__company" />
+          <p class="contact-section__company">{{ SITE_NAME }}</p>
           <p v-for="line in CONTACT_SECTION.lines" :key="line" class="contact-section__line">{{ line }}</p>
           <p class="font-script text-brand contact-section__hint">{{ CONTACT_SECTION.qrHint }}</p>
         </div>
@@ -77,7 +76,6 @@ import { SITE_NAME } from '@/constants/site'
   aspect-ratio: 1;
   object-fit: contain;
   background: #fff;
-  border: 1px solid #ccc;
 }
 
 .contact-section__map {
